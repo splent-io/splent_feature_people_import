@@ -1,0 +1,39 @@
+{% extends shell('app') %}
+
+{% block title %}{{ _('Import people') }}{% endblock %}
+
+{% macro table(people, reason=False) %}
+<div class="table-responsive mb-5">
+    <table class="table align-middle mb-0">
+        <thead><tr><th scope="col">{{ _('Row') }}</th><th scope="col">{{ _('Email') }}</th><th scope="col">{{ _('Name') }}</th><th scope="col">{{ _('Surname') }}</th>{% if reason %}<th scope="col">{{ _('What is wrong') }}</th>{% endif %}</tr></thead>
+        <tbody>
+            {% for p in people %}
+            <tr><td>{{ p.row }}</td><td class="text-break">{{ p.email }}</td><td>{{ p.name }}</td><td>{{ p.surname }}</td>{% if reason %}<td>{{ p.wrong }}</td>{% endif %}</tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endmacro %}
+
+{% block content %}
+<h1 class="h2 mb-4">{{ _('Import people') }}</h1>
+{{ flashes() }}
+<form class="d-flex flex-wrap gap-2 mb-5" method="post" action="{{ url_for('people_import.open_accounts') }}">
+    {{ form.csrf_token }}
+    <input type="hidden" name="people" value="{{ packed }}">
+    {% if new %}<button class="btn btn-primary" type="submit">{{ ngettext('Open %(num)d account', 'Open %(num)d accounts', new | length) }}</button>{% endif %}
+    <a class="btn btn-outline-secondary" href="{{ url_for('people_import.index') }}">{{ _('Choose another list') }}</a>
+</form>
+{% if wrong %}
+<h2 class="h5 mb-3">{{ _('To correct') }} ({{ wrong | length }})</h2>
+{{ table(wrong, True) }}
+{% endif %}
+{% if new %}
+<h2 class="h5 mb-3">{{ _('New') }} ({{ new | length }})</h2>
+{{ table(new) }}
+{% endif %}
+{% if known %}
+<h2 class="h5 mb-3">{{ _('They already have an account') }} ({{ known | length }})</h2>
+{{ table(known) }}
+{% endif %}
+{% endblock %}

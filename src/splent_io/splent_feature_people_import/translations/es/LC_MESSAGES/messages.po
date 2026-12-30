@@ -1,0 +1,159 @@
+# Spanish translations for PROJECT.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-30 22:29+0000\n"
+"PO-Revision-Date: 2026-12-30 22:27+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: es\n"
+"Language-Team: es <LL@li.org>\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0"
+" ? 1 : 2);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: src/splent_io/splent_feature_people_import/__init__.py:22
+#: src/splent_io/splent_feature_people_import/templates/people_import/index.html:3
+#: src/splent_io/splent_feature_people_import/templates/people_import/index.html:6
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:3
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:19
+msgid "Import people"
+msgstr "Importar personas"
+
+#: src/splent_io/splent_feature_people_import/routes.py:59
+#, python-format
+msgid "%(num)d account opened."
+msgid_plural "%(num)d accounts opened."
+msgstr[0] "%(num)d cuenta abierta."
+msgstr[1] "%(num)d cuentas abiertas."
+msgstr[2] "%(num)d cuentas abiertas."
+
+#: src/splent_io/splent_feature_people_import/services.py:63
+#: src/splent_io/splent_feature_people_import/services.py:81
+msgid "The list is empty."
+msgstr "La lista está vacía."
+
+#: src/splent_io/splent_feature_people_import/services.py:67
+msgid "The first row has to name the columns, and one of them is Email."
+msgstr ""
+"La primera fila tiene que decir qué es cada columna, y una de ellas es "
+"Email."
+
+#: src/splent_io/splent_feature_people_import/services.py:98
+msgid "Choose the list again."
+msgstr "Elige la lista otra vez."
+
+#: src/splent_io/splent_feature_people_import/services.py:157
+msgid "No address"
+msgstr "Falta el correo"
+
+#: src/splent_io/splent_feature_people_import/services.py:159
+msgid "That is not an address"
+msgstr "Eso no es un correo"
+
+#: src/splent_io/splent_feature_people_import/services.py:161
+msgid "Twice in the list"
+msgstr "Repetido en la lista"
+
+#: src/splent_io/splent_feature_people_import/services.py:163
+msgid "The name is too long"
+msgstr "El nombre es demasiado largo"
+
+#: src/splent_io/splent_feature_people_import/sheet.py:26
+#: src/splent_io/splent_feature_people_import/sheet.py:39
+msgid "The file is too big."
+msgstr "El fichero es demasiado grande."
+
+#: src/splent_io/splent_feature_people_import/sheet.py:30
+#, python-format
+msgid "There are more than %(number)d rows. Split the list."
+msgstr "Hay más de %(number)d filas. Divide la lista."
+
+#: src/splent_io/splent_feature_people_import/sheet.py:53
+#: src/splent_io/splent_feature_people_import/sheet.py:72
+msgid "That file cannot be read as a spreadsheet."
+msgstr "Ese fichero no se puede leer como hoja de cálculo."
+
+#: src/splent_io/splent_feature_people_import/sheet.py:61
+msgid "Use an Excel file (.xlsx) or a CSV."
+msgstr "Usa un fichero de Excel (.xlsx) o un CSV."
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/index.html:11
+msgid "Excel or CSV file"
+msgstr "Fichero de Excel o CSV"
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/index.html:15
+msgid "Or paste the cells here"
+msgstr "O pega aquí las celdas"
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/index.html:17
+msgid ""
+"The first row names the columns. Email is needed, Name and Surname are "
+"not."
+msgstr ""
+"La primera fila dice qué es cada columna. Hace falta Email; Nombre y "
+"Apellidos son opcionales."
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/index.html:17
+msgid "Each person chooses their password from “Forgot your password?”."
+msgstr "Cada persona elige su contraseña desde «¿Has olvidado tu contraseña?»."
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/index.html:17
+msgid "They cannot sign in with a password until you set one for them in Users."
+msgstr "No podrán entrar con contraseña hasta que les pongas una en Usuarios."
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/index.html:19
+msgid "Check the list"
+msgstr "Revisar la lista"
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:8
+msgid "Row"
+msgstr "Fila"
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:8
+msgid "Email"
+msgstr "Correo"
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:8
+msgid "Name"
+msgstr "Nombre"
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:8
+msgid "Surname"
+msgstr "Apellidos"
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:8
+msgid "What is wrong"
+msgstr "Qué falla"
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:24
+#, python-format
+msgid "Open %(num)d account"
+msgid_plural "Open %(num)d accounts"
+msgstr[0] "Abrir %(num)d cuenta"
+msgstr[1] "Abrir %(num)d cuentas"
+msgstr[2] "Abrir %(num)d cuentas"
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:25
+msgid "Choose another list"
+msgstr "Elegir otra lista"
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:28
+msgid "To correct"
+msgstr "Por corregir"
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:32
+msgid "New"
+msgstr "Nuevas"
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:36
+msgid "They already have an account"
+msgstr "Ya tienen cuenta"
+

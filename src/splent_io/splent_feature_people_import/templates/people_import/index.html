@@ -1,0 +1,21 @@
+{% extends shell('app') %}
+
+{% block title %}{{ _('Import people') }}{% endblock %}
+
+{% block content %}
+<h1 class="h2 mb-4">{{ _('Import people') }}</h1>
+{{ flashes() }}
+<form method="post" enctype="multipart/form-data">
+    {{ form.csrf_token }}
+    <div class="mb-4">
+        <label class="form-label" for="pi-file">{{ _('Excel or CSV file') }}</label>
+        <input class="form-control" type="file" id="pi-file" name="file" accept=".xlsx,.csv,.txt">
+    </div>
+    <div class="mb-4">
+        <label class="form-label" for="pi-list">{{ _('Or paste the cells here') }}</label>
+        <textarea class="form-control font-monospace" id="pi-list" name="list" rows="8" aria-describedby="pi-help">{{ typed }}</textarea>
+        <div class="form-text" id="pi-help">{{ _('The first row names the columns. Email is needed, Name and Surname are not.') }}{% if choose %} {{ _('Each person chooses their password from “Forgot your password?”.') }}{% else %} {{ _('They cannot sign in with a password until you set one for them in Users.') }}{% endif %}</div>
+    </div>
+    <button class="btn btn-primary" type="submit">{{ _('Check the list') }}</button>
+</form>
+{% endblock %}

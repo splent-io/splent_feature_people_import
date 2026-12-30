@@ -1,0 +1,151 @@
+# Translations template for PROJECT.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-30 22:29+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: src/splent_io/splent_feature_people_import/__init__.py:22
+#: src/splent_io/splent_feature_people_import/templates/people_import/index.html:3
+#: src/splent_io/splent_feature_people_import/templates/people_import/index.html:6
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:3
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:19
+msgid "Import people"
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/routes.py:59
+#, python-format
+msgid "%(num)d account opened."
+msgid_plural "%(num)d accounts opened."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/splent_io/splent_feature_people_import/services.py:63
+#: src/splent_io/splent_feature_people_import/services.py:81
+msgid "The list is empty."
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/services.py:67
+msgid "The first row has to name the columns, and one of them is Email."
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/services.py:98
+msgid "Choose the list again."
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/services.py:157
+msgid "No address"
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/services.py:159
+msgid "That is not an address"
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/services.py:161
+msgid "Twice in the list"
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/services.py:163
+msgid "The name is too long"
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/sheet.py:26
+#: src/splent_io/splent_feature_people_import/sheet.py:39
+msgid "The file is too big."
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/sheet.py:30
+#, python-format
+msgid "There are more than %(number)d rows. Split the list."
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/sheet.py:53
+#: src/splent_io/splent_feature_people_import/sheet.py:72
+msgid "That file cannot be read as a spreadsheet."
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/sheet.py:61
+msgid "Use an Excel file (.xlsx) or a CSV."
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/index.html:11
+msgid "Excel or CSV file"
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/index.html:15
+msgid "Or paste the cells here"
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/index.html:17
+msgid ""
+"The first row names the columns. Email is needed, Name and Surname are "
+"not."
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/index.html:17
+msgid "Each person chooses their password from “Forgot your password?”."
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/index.html:17
+msgid "They cannot sign in with a password until you set one for them in Users."
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/index.html:19
+msgid "Check the list"
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:8
+msgid "Row"
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:8
+msgid "Email"
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:8
+msgid "Name"
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:8
+msgid "Surname"
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:8
+msgid "What is wrong"
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:24
+#, python-format
+msgid "Open %(num)d account"
+msgid_plural "Open %(num)d accounts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:25
+msgid "Choose another list"
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:28
+msgid "To correct"
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:32
+msgid "New"
+msgstr ""
+
+#: src/splent_io/splent_feature_people_import/templates/people_import/look.html:36
+msgid "They already have an account"
+msgstr ""
+
